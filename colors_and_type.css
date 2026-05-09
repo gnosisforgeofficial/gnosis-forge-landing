@@ -1,0 +1,249 @@
+/* ============================================================
+   GNOSIS FORGE — Colors & Type
+   Retro-neon, cyberpunk-minimalist. Crisp lines, deep blacks,
+   electrified accents. Forge the future.
+   ============================================================ */
+
+/* -------- Webfonts ------------------------------------------- */
+/* Primary brand: Michroma (geometric, all-caps, thin) — closest
+   match on Google Fonts to the GNOSIS FORGE custom wordmark.
+   Secondary: Chakra Petch (techy display, supports tighter UI).
+   Body: Space Grotesk (clean grotesque for readable copy).
+   Mono: JetBrains Mono (data, code, ticker readouts). */
+@import url('https://fonts.googleapis.com/css2?family=Michroma&family=Chakra+Petch:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+
+:root {
+  /* ---------- CORE BRAND COLORS -------------------------------
+     Two anchors: the void (near-black) and the signal (neon).
+     Purple is the soul; green is the spark.
+  --------------------------------------------------------------- */
+
+  /* Void / surface */
+  --void:           #050507;   /* deepest black, page background */
+  --obsidian:       #0B0B12;   /* primary surface */
+  --carbon:         #14141F;   /* elevated surface (cards) */
+  --graphite:       #1F1F2E;   /* secondary surface */
+  --slate:          #2A2A3D;   /* borders on dark */
+  --ash:            #3D3D55;   /* muted dividers */
+
+  /* Light side */
+  --paper:          #F4F1EA;   /* warm off-white, document bg */
+  --bone:           #E8E5DC;   /* soft section bg */
+  --fog:            #C9C6BC;   /* subtle borders on light */
+
+  /* Neon spectrum — the brand lives here */
+  --neon-green:     #B5FF6E;   /* primary accent, "spark" */
+  --neon-green-bright:#C8FF82;
+  --neon-green-deep:#7AC93D;
+  --neon-purple:    #6B2BFF;   /* primary accent, "gnosis" */
+  --neon-purple-bright:#8A4DFF;
+  --neon-purple-deep:#4A1AC9;
+  --neon-yellow:    #FFE863;   /* warm signal */
+  --neon-cyan:      #4FE3FF;   /* tertiary signal */
+  --neon-magenta:   #FF3DCB;   /* alert / hot */
+
+  /* Glow tints (for shadows + halos) */
+  --glow-green:     rgba(181, 255, 110, 0.45);
+  --glow-purple:    rgba(107, 43, 255, 0.55);
+  --glow-cyan:      rgba(79, 227, 255, 0.40);
+
+  /* ---------- SEMANTIC FOREGROUNDS ---------------------------- */
+  --fg-1:           #F4F1EA;   /* primary text on dark */
+  --fg-2:           #B8B5AB;   /* secondary text on dark */
+  --fg-3:           #6E6C66;   /* tertiary / muted */
+  --fg-inv-1:       #050507;   /* primary text on light */
+  --fg-inv-2:       #3D3D55;   /* secondary text on light */
+
+  /* ---------- SEMANTIC SURFACES ------------------------------- */
+  --bg:             var(--void);
+  --bg-elev-1:      var(--obsidian);
+  --bg-elev-2:      var(--carbon);
+  --bg-elev-3:      var(--graphite);
+  --bg-light:       var(--paper);
+
+  /* ---------- BORDERS ----------------------------------------- */
+  --border-1:       var(--slate);            /* default on dark */
+  --border-2:       rgba(255,255,255,0.08);  /* subtle on dark */
+  --border-hot:     var(--neon-green);       /* active / accent */
+  --border-light:   #0B0B12;                 /* black hairline on light */
+  --border-light-2: var(--fog);
+
+  /* ---------- STATUS ------------------------------------------ */
+  --success:        var(--neon-green);
+  --warning:        var(--neon-yellow);
+  --danger:         var(--neon-magenta);
+  --info:           var(--neon-cyan);
+
+  /* ---------- TYPOGRAPHY: FAMILIES ---------------------------- */
+  --font-display:   'Michroma', 'Chakra Petch', system-ui, sans-serif; /* logo, hero */
+  --font-tech:      'Chakra Petch', 'Space Grotesk', system-ui, sans-serif; /* H2/H3, UI labels */
+  --font-body:      'Space Grotesk', system-ui, -apple-system, sans-serif;
+  --font-mono:      'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, monospace;
+
+  /* ---------- TYPE SCALE (modular, ~1.25) --------------------- */
+  --fs-12: 0.75rem;
+  --fs-13: 0.8125rem;
+  --fs-14: 0.875rem;
+  --fs-16: 1rem;
+  --fs-18: 1.125rem;
+  --fs-20: 1.25rem;
+  --fs-24: 1.5rem;
+  --fs-32: 2rem;
+  --fs-40: 2.5rem;
+  --fs-56: 3.5rem;
+  --fs-72: 4.5rem;
+  --fs-96: 6rem;
+
+  /* ---------- SPACING (4px base) ------------------------------ */
+  --s-1:  4px;
+  --s-2:  8px;
+  --s-3:  12px;
+  --s-4:  16px;
+  --s-5:  24px;
+  --s-6:  32px;
+  --s-7:  48px;
+  --s-8:  64px;
+  --s-9:  96px;
+  --s-10: 128px;
+
+  /* ---------- RADII ------------------------------------------- */
+  --r-xs:  4px;
+  --r-sm:  8px;
+  --r-md:  12px;   /* default cards */
+  --r-lg:  18px;
+  --r-xl:  24px;
+  --r-2xl: 32px;   /* hero panels */
+  --r-pill: 999px;
+
+  /* ---------- SHADOWS / GLOWS --------------------------------- */
+  --shadow-sm: 0 1px 0 rgba(0,0,0,0.6), 0 2px 4px rgba(0,0,0,0.4);
+  --shadow-md: 0 4px 12px rgba(0,0,0,0.55), 0 0 0 1px rgba(255,255,255,0.04);
+  --shadow-lg: 0 18px 50px rgba(0,0,0,0.6), 0 0 0 1px rgba(255,255,255,0.04);
+
+  /* The "neon" glow stack — the signature look */
+  --glow-green-sm: 0 0 8px var(--glow-green), 0 0 24px rgba(181,255,110,0.18);
+  --glow-green-md: 0 0 0 1px var(--neon-green), 0 0 16px var(--glow-green), 0 0 36px rgba(181,255,110,0.25);
+  --glow-purple-sm:0 0 10px var(--glow-purple), 0 0 28px rgba(107,43,255,0.20);
+  --glow-purple-md:0 0 0 1px var(--neon-purple), 0 0 18px var(--glow-purple), 0 0 40px rgba(107,43,255,0.30);
+
+  /* ---------- MOTION ------------------------------------------ */
+  --ease-out:   cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in:    cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-snap:  cubic-bezier(0.34, 1.56, 0.64, 1);
+  --dur-fast:   120ms;
+  --dur-base:   220ms;
+  --dur-slow:   420ms;
+}
+
+/* ============================================================
+   SEMANTIC TYPE BLOCKS
+   ============================================================ */
+.gf-display, h1.gf-h1 {
+  font-family: var(--font-display);
+  font-weight: 400; /* Michroma only ships 400 */
+  font-size: clamp(2.5rem, 6vw, var(--fs-96));
+  line-height: 1.0;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--fg-1);
+}
+
+h2.gf-h2 {
+  font-family: var(--font-tech);
+  font-weight: 600;
+  font-size: clamp(1.75rem, 3vw, var(--fs-56));
+  line-height: 1.05;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--fg-1);
+}
+
+h3.gf-h3 {
+  font-family: var(--font-tech);
+  font-weight: 500;
+  font-size: var(--fs-32);
+  line-height: 1.1;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--fg-1);
+}
+
+h4.gf-h4 {
+  font-family: var(--font-tech);
+  font-weight: 600;
+  font-size: var(--fs-20);
+  line-height: 1.2;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--fg-1);
+}
+
+.gf-eyebrow, .gf-label {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  font-size: var(--fs-12);
+  line-height: 1;
+  letter-spacing: 0.20em;
+  text-transform: uppercase;
+  color: var(--neon-green);
+}
+
+p.gf-p, .gf-body {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--fs-16);
+  line-height: 1.55;
+  letter-spacing: 0;
+  color: var(--fg-2);
+  text-wrap: pretty;
+}
+
+.gf-lead {
+  font-family: var(--font-body);
+  font-weight: 400;
+  font-size: var(--fs-20);
+  line-height: 1.45;
+  color: var(--fg-1);
+  text-wrap: pretty;
+}
+
+code, .gf-mono {
+  font-family: var(--font-mono);
+  font-size: var(--fs-13);
+  letter-spacing: 0.02em;
+  color: var(--neon-green);
+}
+
+/* ============================================================
+   UTILITIES — used throughout UI kits
+   ============================================================ */
+.gf-glow-green { box-shadow: var(--glow-green-md); }
+.gf-glow-purple{ box-shadow: var(--glow-purple-md); }
+
+.gf-grid-bg {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+  background-position: -1px -1px;
+}
+
+.gf-scanlines {
+  background-image: repeating-linear-gradient(
+    0deg,
+    rgba(255,255,255,0.025) 0px,
+    rgba(255,255,255,0.025) 1px,
+    transparent 1px,
+    transparent 3px
+  );
+}
+
+/* The signature "double outline" treatment from the neon logo:
+   inner color + black inset stroke. Use sparingly. */
+.gf-double-stroke {
+  -webkit-text-stroke: 2px var(--void);
+  paint-order: stroke fill;
+  text-shadow:
+    0 0 0 currentColor,
+    0 0 12px var(--glow-green);
+}
